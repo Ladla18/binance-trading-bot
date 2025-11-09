@@ -1,0 +1,35 @@
+# Trading Strategy Configuration
+strategy:
+  name: "RSI_MA_Crossover"
+  rsi_period: 14
+  rsi_oversold: 30
+  rsi_overbought: 70
+  fast_ma_period: 50
+  slow_ma_period: 200
+  stop_loss_pct: 2.0  # 2% stop loss
+  take_profit_pct: 5.0  # 5% take profit
+  max_risk_per_trade: 2.0  # 2% of portfolio per trade
+
+# Trading Parameters
+trading:
+  symbol: "BTCUSDT"
+  initial_cash: 10000.0  # Starting capital in USDT
+  commission: 0.001  # 0.1% commission (Binance spot trading fee)
+  max_position_size: 0.95  # Maximum 95% of portfolio in a single position
+
+# Backtesting Configuration
+backtesting:
+  start_date: "2023-01-01"
+  end_date: "2024-01-01"
+  timeframe: "1d"  # Daily candles
+
+# Paper Trading Configuration
+paper_trading:
+  enabled: true
+  update_interval: 60  # Check for signals every 60 seconds
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/trading.log"
+
